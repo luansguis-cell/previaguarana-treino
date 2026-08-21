@@ -75,17 +75,25 @@ ol {
 
 .hero__bg-fruit {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  mix-blend-mode: luminosity;
+  width: clamp(220px, 26vw, 380px);
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.45));
+  pointer-events: none;
+}
+
+.hero__bg-fruit--left {
+  left: clamp(-4rem, -2vw, 1rem);
+  bottom: clamp(-2rem, 4vh, 4rem);
+}
+
+.hero__bg-fruit--right {
+  right: clamp(-4rem, -2vw, 1rem);
+  top: clamp(2rem, 8vh, 6rem);
 }
 
 .hero__scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(6, 51, 26, 0.55) 0%, rgba(6, 51, 26, 0.88) 60%, var(--green-900) 100%);
+  background: radial-gradient(60% 55% at 50% 45%, rgba(6, 51, 26, 0.55) 0%, rgba(6, 51, 26, 0.88) 75%, var(--green-900) 100%);
 }
 
 .hero__content {
@@ -498,5 +506,10 @@ ol {
 
   .showcase__progress {
     display: none;
+  }
+
+  .hero__bg-fruit {
+    width: clamp(140px, 34vw, 220px);
+    opacity: 0.5 !important;
   }
 }
