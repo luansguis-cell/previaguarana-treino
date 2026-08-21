@@ -1,4 +1,4 @@
-import lata350 from "../assets/products/lata-350ml.jpg";
+import lata350 from "../assets/products/lata-350ml.webp";
 import fardo12 from "../assets/products/fardo-12-latas.webp";
 import lataZero from "../assets/products/lata-zero-350ml.webp";
 import garrafaZero1l from "../assets/products/garrafa-zero-1l.webp";
